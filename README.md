@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://files.catbox.moe/m5r1fe.png" width="160" alt="SAKATA BAILEYS">
+  <img src="https://pixhost.to/show/7634/819519213_malsztech.png" width="160" alt="MALSZ BAILEYS">
 </p>
 
 # Malsz Baileys
