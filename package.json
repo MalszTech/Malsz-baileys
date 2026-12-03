@@ -1,0 +1,17 @@
+{
+  "name": "malsz-baileys",
+  "version": "1.0.0",
+  "description": "Custom WhatsApp Web client library",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "pino": "^9.6.0",
+    "ws": "^8.18.0",
+    "protobufjs": "^7.4.0",
+    "qrcode": "^1.5.4",
+    "libsignal": "^2.0.1"
+  }
+}
