@@ -1,4 +1,8 @@
-# My Baileys
+<p align="center">
+  <img src="https://files.catbox.moe/m5r1fe.png" width="160" alt="SAKATA BAILEYS">
+</p>
+
+# Malsz Baileys
 
 Custom WhatsApp Web client library for Node.js.
 
