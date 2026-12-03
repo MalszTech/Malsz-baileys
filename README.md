@@ -1,7 +1,3 @@
-<p align="center">
-  alt="MALSZ BAILEYS">
-</p>
-
 # Malsz Baileys
 
 Custom WhatsApp Web client library for Node.js.
